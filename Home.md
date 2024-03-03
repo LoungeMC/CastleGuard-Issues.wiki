@@ -13,7 +13,7 @@ Welcome to the CastleGuard wiki!
 
 
 ## Configs
-See the [default config](https://github.com/LoungeMC/CastleGuard-Issues/wiki/Default-Config) page for example configs. Make sure to `/castleguard reload` after it's been updated to take effect.
+See the [default config](https://github.com/LoungeMC/CastleGuard-Issues/wiki/Configs) page for example configs. Make sure to `/castleguard reload` after it's been updated to take effect.
 
 ## Permissions
 | Permission| Explaination | 
